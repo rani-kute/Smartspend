@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SmartSpend</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+            background:
+                radial-gradient(circle at 10% 15%, #f8d9e9, transparent 35%),
+                radial-gradient(circle at 90% 85%, #ead8ed, transparent 35%),
+                linear-gradient(135deg, #fff7fb, #f9edf5);
+        }
+
+        .login-container {
+            width: 100%;
+            max-width: 440px;
+            padding: 42px 38px;
+            background: rgba(255, 255, 255, 0.96);
+            border: 1px solid #f2e3ed;
+            border-radius: 23px;
+            box-shadow: 0 18px 55px rgba(171, 91, 135, 0.12);
+        }
+
+        .logo {
+            text-align: center;
+            margin-bottom: 34px;
+        }
+
+        .logo-icon {
+            width: 68px;
+            height: 68px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 17px;
+            border-radius: 21px;
+            background: linear-gradient(135deg, #df65a1, #ad76ad);
+            color: white;
+            font-size: 31px;
+            font-weight: 800;
+            box-shadow: 0 8px 20px rgba(217, 79, 145, 0.23);
+        }
+
+        .logo h1 {
+            color: #302535;
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 9px;
+        }
+
+        .logo p {
+            color: #928492;
+            font-size: 13px;
+        }
+
+        .welcome-text {
+            margin-bottom: 25px;
+        }
+
+        .welcome-text h2 {
+            color: #302535;
+            font-size: 21px;
+            margin-bottom: 7px;
+        }
+
+        .welcome-text p {
+            color: #928492;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .form-group {
+            margin-bottom: 21px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #514451;
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 9px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #f0e3eb;
+            border-radius: 11px;
+            outline: none;
+            font-size: 13px;
+            color: #302535;
+            background: #fffafd;
+            transition: 0.25s;
+        }
+
+        .form-group input::placeholder {
+            color: #b5a7b3;
+        }
+
+        .form-group input:focus {
+            border-color: #d94f91;
+            background: white;
+            box-shadow: 0 0 0 4px rgba(217, 79, 145, 0.09);
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 11px;
+            background: linear-gradient(135deg, #df65a1, #ad76ad);
+            color: white;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.25s;
+            box-shadow: 0 7px 17px rgba(217, 79, 145, 0.18);
+        }
+
+        .login-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 23px rgba(217, 79, 145, 0.25);
+        }
+
+        .form-message {
+            margin-top: 15px;
+            font-size: 12px;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        .register-link {
+            margin-top: 26px;
+            text-align: center;
+            color: #928492;
+            font-size: 13px;
+        }
+
+        .register-link a {
+            color: #c33f82;
+            font-weight: 700;
+            text-decoration: none;
+            margin-left: 4px;
+        }
+
+        .register-link a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            margin-top: 28px;
+            padding-top: 20px;
+            border-top: 1px solid #f3e8ef;
+            text-align: center;
+            color: #b1a3af;
+            font-size: 11px;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 16px;
+            }
+
+            .login-container {
+                padding: 33px 23px;
+                border-radius: 19px;
+            }
+
+            .logo h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="logo">
+            <div class="logo-icon">₹</div>
+            <h1>SmartSpend</h1>
+            <p>Manage your money smarter</p>
+        </div>
+
+        <div class="welcome-text">
+            <h2>Welcome Back! 👋</h2>
+            <p>Login to your account and take control of your finances.</p>
+        </div>
+
+        <form id="loginForm">
+
+            <div class="form-group">
+                <label for="loginUsername">Username</label>
+                <input
+                    type="text"
+                    id="loginUsername"
+                    placeholder="Enter your username"
+                    autocomplete="username"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="login-btn">
+                Login to SmartSpend →
+            </button>
+
+            <div id="loginMessage" class="form-message"></div>
+
+        </form>
+
+        <div class="register-link">
+            Don't have an account?
+            <a href="register.html">Create Account</a>
+        </div>
+
+        <div class="footer">
+            SmartSpend © 2026 | Smart Expense Manager
+        </div>
+
+    </div>
+
+    <script src="../js/config.js"></script>
+    <script src="../js/auth.js"></script>
+
+</body>
+</html>

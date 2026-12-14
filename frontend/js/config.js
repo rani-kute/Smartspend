@@ -2,7 +2,7 @@
    SMARTSPEND - API CONFIGURATION
 ========================================= */
 
-const API_BASE_URL = "http://127.0.0.1:8000/api";
+const API_BASE_URL = "https://smartspend-jraj.onrender.com/api";
 
 const TOKEN_KEY = "smartspend_token";
 const USERNAME_KEY = "smartspend_username";
